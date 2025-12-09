@@ -167,6 +167,12 @@
             font-size: 20px;
         }
 
+        .content-section h4 {
+            color: #667eea;
+            margin: 15px 0 10px 0;
+            font-size: 18px;
+        }
+
         .content-section p {
             line-height: 1.8;
             color: #555;
@@ -233,28 +239,8 @@
             margin-bottom: 10px;
         }
 
-        .references {
-            background: #f8f9fa;
-            padding: 20px;
-            border-radius: 10px;
-            margin-top: 20px;
-        }
-
-        .references h3 {
-            color: #667eea;
-            margin-bottom: 15px;
-        }
-
-        .references ol {
-            margin-left: 25px;
-        }
-
-        .references li {
-            margin-bottom: 10px;
-            line-height: 1.6;
-        }
-
         .referencias-section {
+            display: none;
             background: white;
             padding: 40px 20px;
             margin-top: 30px;
@@ -292,6 +278,15 @@
 
         .referencias-container em {
             color: #667eea;
+        }
+
+        .referencias-container a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .referencias-container a:hover {
+            text-decoration: underline;
         }
 
         @media (max-width: 768px) {
@@ -342,7 +337,604 @@
             <p><strong>Cambios recientes:</strong> Actualización de frameworks, nuevas secciones sobre sensores móviles y servicios en la nube.</p>
         </div>
 
-        <!-- Requisitos Básicos -->
+        <!-- Sistemas Operativos Móviles -->
+        <div class="content-section">
+            <h2>📱 Sistemas Operativos Móviles y sus Arquitecturas</h2>
+            
+            <h3>Principales Sistemas Operativos Móviles</h3>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h4>🤖 Android</h4>
+                    <p><strong>Desarrollador:</strong> Google LLC</p>
+                    <p><strong>Cuota de mercado:</strong> ~70% mundial</p>
+                    <p><strong>Lenguajes:</strong> Java, Kotlin</p>
+                    <p><strong>Características:</strong></p>
+                    <ul>
+                        <li>Código abierto (AOSP)</li>
+                        <li>Alta personalización</li>
+                        <li>Google Play Store</li>
+                        <li>Múltiples fabricantes</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>🍎 iOS</h4>
+                    <p><strong>Desarrollador:</strong> Apple Inc.</p>
+                    <p><strong>Cuota de mercado:</strong> ~28% mundial</p>
+                    <p><strong>Lenguajes:</strong> Swift, Objective-C</p>
+                    <p><strong>Características:</strong></p>
+                    <ul>
+                        <li>Ecosistema cerrado</li>
+                        <li>Alto rendimiento</li>
+                        <li>App Store exclusiva</li>
+                        <li>Actualizaciones rápidas</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Arquitectura de Android</h3>
+            <p>Android está construido en capas sobre el kernel de Linux:</p>
+            
+            <div class="highlight-box">
+                <h4>Capas de la Arquitectura Android:</h4>
+                <p><strong>1. Kernel de Linux:</strong> Gestión de memoria, procesos, drivers de hardware, seguridad.</p>
+                <p><strong>2. HAL (Hardware Abstraction Layer):</strong> Interfaces estándar para acceder al hardware.</p>
+                <p><strong>3. Android Runtime (ART):</strong> Ejecuta aplicaciones Android, compilación AOT.</p>
+                <p><strong>4. Librerías Nativas:</strong> C/C++ para gráficos (OpenGL), base de datos (SQLite), web (WebKit).</p>
+                <p><strong>5. Framework de Aplicaciones:</strong> APIs de Java/Kotlin para desarrolladores.</p>
+                <p><strong>6. Aplicaciones:</strong> Apps del sistema y de terceros.</p>
+            </div>
+
+            <h3>Arquitectura de iOS</h3>
+            <p>iOS utiliza una arquitectura en capas basada en Darwin (BSD Unix):</p>
+            
+            <div class="highlight-box">
+                <h4>Capas de la Arquitectura iOS:</h4>
+                <p><strong>1. Core OS:</strong> Kernel Darwin, seguridad, drivers de bajo nivel.</p>
+                <p><strong>2. Core Services:</strong> Frameworks fundamentales (Core Foundation, Core Data, Grand Central Dispatch).</p>
+                <p><strong>3. Media:</strong> Gráficos (Core Graphics, Metal), audio y video.</p>
+                <p><strong>4. Cocoa Touch:</strong> Framework de UI, gestos táctiles, notificaciones.</p>
+            </div>
+
+            <div class="image-placeholder">
+                🖼️ Diagrama: Comparativa de Arquitecturas Android vs iOS
+            </div>
+        </div>
+
+        <!-- Aplicaciones Nativas y Multiplataforma -->
+        <div class="content-section">
+            <h2>🔄 Aplicaciones Nativas y Multiplataforma</h2>
+
+            <h3>Desarrollo Nativo</h3>
+            <p>Las aplicaciones nativas se desarrollan específicamente para una plataforma usando sus lenguajes y herramientas oficiales.</p>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h4>✅ Ventajas del Desarrollo Nativo</h4>
+                    <ul>
+                        <li>Máximo rendimiento</li>
+                        <li>Acceso completo a APIs del sistema</li>
+                        <li>Experiencia de usuario óptima</li>
+                        <li>Integración perfecta con el SO</li>
+                        <li>Soporte inmediato de nuevas funciones</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>❌ Desventajas del Desarrollo Nativo</h4>
+                    <ul>
+                        <li>Mayor tiempo de desarrollo</li>
+                        <li>Costos más elevados</li>
+                        <li>Equipos separados por plataforma</li>
+                        <li>Doble mantenimiento de código</li>
+                        <li>Curva de aprendizaje por plataforma</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Desarrollo Multiplataforma</h3>
+            <p>Permite escribir código una vez y ejecutarlo en múltiples plataformas.</p>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h4>✅ Ventajas Multiplataforma</h4>
+                    <ul>
+                        <li>Desarrollo más rápido</li>
+                        <li>Un solo código base</li>
+                        <li>Menor costo de desarrollo</li>
+                        <li>Equipo unificado</li>
+                        <li>Mantenimiento simplificado</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>❌ Desventajas Multiplataforma</h4>
+                    <ul>
+                        <li>Rendimiento ligeramente inferior</li>
+                        <li>Limitaciones en APIs nativas</li>
+                        <li>Dependencia de frameworks externos</li>
+                        <li>UI puede no ser 100% nativa</li>
+                        <li>Tamaño de app mayor</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Frameworks Multiplataforma Populares</h3>
+            <ul>
+                <li><strong>React Native:</strong> JavaScript/React - Apps casi nativas</li>
+                <li><strong>Flutter:</strong> Dart - Renderizado propio con alto rendimiento</li>
+                <li><strong>Ionic:</strong> HTML/CSS/JS - Aplicaciones híbridas web</li>
+                <li><strong>Xamarin:</strong> C#/.NET - Compartir lógica, UI nativa opcional</li>
+                <li><strong>Kotlin Multiplatform:</strong> Compartir lógica en Kotlin</li>
+            </ul>
+
+            <div class="image-placeholder">
+                🖼️ Tabla Comparativa: Nativo vs Multiplataforma (Performance, Costo, Tiempo)
+            </div>
+        </div>
+
+        <!-- Hardware de Dispositivos Móviles -->
+        <div class="content-section">
+            <h2>⚙️ Hardware de Dispositivos Móviles</h2>
+
+            <h3>Componentes de Hardware Principales</h3>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h4>🧠 Procesador (SoC)</h4>
+                    <p><strong>System on Chip:</strong> Integra CPU, GPU, NPU, modem, ISP en un solo chip.</p>
+                    <p><strong>Principales fabricantes:</strong></p>
+                    <ul>
+                        <li>Qualcomm Snapdragon</li>
+                        <li>Apple A-Series, M-Series</li>
+                        <li>MediaTek Dimensity</li>
+                        <li>Samsung Exynos</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>💾 Memoria</h4>
+                    <p><strong>RAM:</strong> 4GB - 18GB típicamente</p>
+                    <p><strong>Almacenamiento:</strong> 64GB - 1TB</p>
+                    <p><strong>Tipos:</strong></p>
+                    <ul>
+                        <li>LPDDR4/LPDDR5 (RAM)</li>
+                        <li>UFS 3.1/4.0 (Almacenamiento)</li>
+                        <li>eMMC (gama baja)</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>📱 Pantalla</h4>
+                    <p><strong>Tecnologías:</strong></p>
+                    <ul>
+                        <li>AMOLED/OLED - Negros puros, bajo consumo</li>
+                        <li>LCD/IPS - Menor costo</li>
+                        <li>LTPO - Tasa refresco variable</li>
+                    </ul>
+                    <p><strong>Resoluciones:</strong> HD+ hasta 4K+</p>
+                    <p><strong>Refresco:</strong> 60Hz - 120Hz+</p>
+                </div>
+
+                <div class="card">
+                    <h4>🔋 Batería</h4>
+                    <p><strong>Capacidades típicas:</strong> 3000-6000 mAh</p>
+                    <p><strong>Tecnología:</strong> Li-Po, Li-ion</p>
+                    <p><strong>Carga rápida:</strong> 18W - 240W</p>
+                    <p><strong>Carga inalámbrica:</strong> Qi estándar</p>
+                </div>
+
+                <div class="card">
+                    <h4>📷 Cámaras</h4>
+                    <p><strong>Sistema multicámara:</strong></p>
+                    <ul>
+                        <li>Principal (wide)</li>
+                        <li>Ultra gran angular</li>
+                        <li>Telefoto/Zoom óptico</li>
+                        <li>Macro</li>
+                    </ul>
+                    <p><strong>Megapíxeles:</strong> 12MP - 200MP</p>
+                </div>
+
+                <div class="card">
+                    <h4>📡 Conectividad</h4>
+                    <ul>
+                        <li><strong>Celular:</strong> 4G LTE, 5G</li>
+                        <li><strong>WiFi:</strong> 802.11ac, WiFi 6/6E/7</li>
+                        <li><strong>Bluetooth:</strong> 5.0 - 5.3</li>
+                        <li><strong>NFC:</strong> Pagos y transferencias</li>
+                        <li><strong>GPS:</strong> Multi-GNSS</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Consideraciones para Desarrolladores</h3>
+            <ul>
+                <li><strong>Fragmentación de hardware:</strong> Probar en múltiples dispositivos</li>
+                <li><strong>Optimización de batería:</strong> Evitar procesos intensivos constantes</li>
+                <li><strong>Gestión de memoria:</strong> Liberar recursos no utilizados</li>
+                <li><strong>Compatibilidad de sensores:</strong> Verificar disponibilidad antes de usar</li>
+                <li><strong>Resoluciones variables:</strong> Diseñar interfaces escalables</li>
+            </ul>
+
+            <div class="image-placeholder">
+                🖼️ Infografía: Anatomía Interna de un Smartphone Moderno
+            </div>
+        </div>
+
+        <!-- Lenguajes de Programación -->
+        <div class="content-section">
+            <h2>💻 Lenguajes de Programación de Aplicaciones Móviles</h2>
+
+            <h3>Lenguajes para Desarrollo Nativo</h3>
+
+            <div class="highlight-box">
+                <h4>🤖 Android</h4>
+                <p><strong>Kotlin (Oficial desde 2019):</strong></p>
+                <ul>
+                    <li>Lenguaje moderno, conciso y seguro</li>
+                    <li>Interoperable 100% con Java</li>
+                    <li>Null safety incorporado</li>
+                    <li>Corrutinas para programación asíncrona</li>
+                    <li>Preferido por Google</li>
+                </ul>
+
+                <div class="code-example">// Ejemplo Kotlin
+data class Usuario(val nombre: String, val edad: Int)
+
+fun main() {
+    val usuario = Usuario("Ana", 25)
+    println("Hola ${usuario.nombre}")
+}</div>
+
+                <p><strong>Java:</strong></p>
+                <ul>
+                    <li>Lenguaje tradicional de Android</li>
+                    <li>Gran cantidad de librerías y recursos</li>
+                    <li>Amplia comunidad de desarrolladores</li>
+                    <li>Sigue siendo soportado</li>
+                </ul>
+            </div>
+
+            <div class="highlight-box">
+                <h4>🍎 iOS</h4>
+                <p><strong>Swift (Oficial desde 2014):</strong></p>
+                <ul>
+                    <li>Lenguaje moderno y potente de Apple</li>
+                    <li>Sintaxis clara y expresiva</li>
+                    <li>Seguridad de tipos y memoria</li>
+                    <li>Alto rendimiento</li>
+                    <li>SwiftUI para interfaces declarativas</li>
+                </ul>
+
+                <div class="code-example">// Ejemplo Swift
+struct Usuario {
+    let nombre: String
+    let edad: Int
+}
+
+let usuario = Usuario(nombre: "Ana", edad: 25)
+print("Hola \(usuario.nombre)")</div>
+
+                <p><strong>Objective-C:</strong></p>
+                <ul>
+                    <li>Lenguaje previo a Swift</li>
+                    <li>Utilizado en apps legacy</li>
+                    <li>Compatible con código Swift</li>
+                    <li>Sintaxis más compleja</li>
+                </ul>
+            </div>
+
+            <h3>Lenguajes para Desarrollo Multiplataforma</h3>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h4>⚛️ JavaScript/TypeScript</h4>
+                    <p><strong>Frameworks:</strong> React Native, Ionic, NativeScript</p>
+                    <ul>
+                        <li>Lenguaje web estándar</li>
+                        <li>Enorme ecosistema npm</li>
+                        <li>TypeScript agrega tipado estático</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>🎯 Dart</h4>
+                    <p><strong>Framework:</strong> Flutter</p>
+                    <ul>
+                        <li>Desarrollado por Google</li>
+                        <li>Optimizado para UI</li>
+                        <li>Compilación AOT y JIT</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>💎 C#</h4>
+                    <p><strong>Framework:</strong> Xamarin, .NET MAUI</p>
+                    <ul>
+                        <li>Lenguaje de Microsoft</li>
+                        <li>Fuertemente tipado</li>
+                        <li>Integración con Visual Studio</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>🌐 HTML/CSS/JavaScript</h4>
+                    <p><strong>Tecnología:</strong> Apps híbridas, PWAs</p>
+                    <ul>
+                        <li>Tecnologías web estándar</li>
+                        <li>Cordova/Capacitor como puente</li>
+                        <li>Portabilidad máxima</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="image-placeholder">
+                🖼️ Gráfico: Popularidad de Lenguajes para Desarrollo Móvil 2025
+            </div>
+        </div>
+
+        <!-- Entornos y Herramientas de Desarrollo Nativo -->
+        <div class="content-section">
+            <h2>🔧 Entornos y Herramientas de Desarrollo Nativo</h2>
+
+            <h3>Android Studio</h3>
+            <div class="highlight-box">
+                <p><strong>IDE oficial para Android desarrollado por Google basado en IntelliJ IDEA.</strong></p>
+                
+                <h4>Características principales:</h4>
+                <ul>
+                    <li><strong>Editor inteligente:</strong> Autocompletado, refactorización, análisis de código</li>
+                    <li><strong>Emulador Android:</strong> Simulación de dispositivos virtuales</li>
+                    <li><strong>Gradle Build System:</strong> Gestión de dependencias y compilación</li>
+                    <li><strong>Layout Editor:</strong> Diseño visual de interfaces XML</li>
+                    <li><strong>Profiler:</strong> Análisis de CPU, memoria, red y batería</li>
+                    <li><strong>APK Analyzer:</strong> Inspección del tamaño y contenido de APKs</li>
+                    <li><strong>Logcat:</strong> Visualización de logs del sistema</li>
+                    <li><strong>Soporte Kotlin nativo:</strong> Primera clase para Kotlin</li>
+                </ul>
+
+                <p><strong>Requisitos del sistema:</strong></p>
+                <ul>
+                    <li>Windows 10/11, macOS 10.14+, Linux (64-bit)</li>
+                    <li>8 GB RAM mínimo (16 GB recomendado)</li>
+                    <li>8 GB espacio en disco</li>
+                </ul>
+            </div>
+
+            <h3>Xcode</h3>
+            <div class="highlight-box">
+                <p><strong>IDE oficial de Apple para desarrollo iOS, iPadOS, macOS, watchOS y tvOS.</strong></p>
+                
+                <h4>Características principales:</h4>
+                <ul>
+                    <li><strong>Interface Builder:</strong> Diseño visual con Storyboards</li>
+                    <li><strong>SwiftUI Preview:</strong> Vista previa en tiempo real de SwiftUI</li>
+                    <li><strong>Simulator:</strong> Emuladores de iPhone, iPad, Apple Watch</li>
+                    <li><strong>Instruments:</strong> Herramientas avanzadas de profiling</li>
+                    <li><strong>LLDB Debugger:</strong> Depuración potente integrada</li>
+                    <li><strong>Source Control:</strong> Integración Git nativa</li>
+                    <li><strong>TestFlight:</strong> Distribución beta integrada</li>
+                    <li><strong>Swift Playgrounds:</strong> Experimentación interactiva de código</li>
+                </ul>
+
+                <p><strong>Requisitos del sistema:</strong></p>
+                <ul>
+                    <li>macOS exclusivamente (12.0 Monterey o superior)</li>
+                    <li>8 GB RAM mínimo (16 GB recomendado)</li>
+                    <li>40+ GB espacio en disco</li>
+                    <li>Cuenta Apple Developer (gratuita para desarrollo local, $99/año para publicación)</li>
+                </ul>
+            </div>
+
+            <h3>Herramientas Complementarias</h3>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h4>🔍 Debugging y Testing</h4>
+                    <ul>
+                        <li><strong>ADB (Android Debug Bridge):</strong> Línea de comandos Android</li>
+                        <li><strong>Flipper:</strong> Debugger visual multiplataforma</li>
+                        <li><strong>Charles Proxy:</strong> Inspección de tráfico HTTP/HTTPS</li>
+                        <li><strong>Firebase Test Lab:</strong> Testing en dispositivos reales en la nube</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>🎨 Diseño y Prototipado</h4>
+                    <ul>
+                        <li><strong>Figma:</strong> Diseño colaborativo de interfaces</li>
+                        <li><strong>Sketch:</strong> Herramienta de diseño para macOS</li>
+                        <li><strong>Adobe XD:</strong> Diseño y prototipado UX/UI</li>
+                        <li><strong>Zeplin:</strong> Handoff diseño-desarrollo</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>📊 Análisis y Monitoreo</h4>
+                    <ul>
+                        <li><strong>Firebase Analytics:</strong> Análisis de comportamiento</li>
+                        <li><strong>Google Analytics:</strong> Métricas de uso</li>
+                        <li><strong>Crashlytics:</strong> Reportes de crashes</li>
+                        <li><strong>AppCenter:</strong> DevOps para móviles</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>⚡ Optimización</h4>
+                    <ul>
+                        <li><strong>ProGuard/R8:</strong> Ofuscación y minimización Android</li>
+                        <li><strong>App Thinning:</strong> Optimización de tamaño iOS</li>
+                        <li><strong>LeakCanary:</strong> Detección de memory leaks</li>
+                        <li><strong>Stetho:</strong> Bridge de debugging</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="image-placeholder">
+                🖼️ Screenshot: Interfaces de Android Studio y Xcode
+            </div>
+        </div>
+
+        <!-- Diseño de Interfaces con Controles -->
+        <div class="content-section">
+            <h2>🎨 Diseño de Interfaces de Usuario Utilizando Controles</h2>
+
+            <h3>Controles Básicos de UI</h3>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h4>📝 Controles de Entrada</h4>
+                    <ul>
+                        <li><strong>TextField/EditText:</strong> Entrada de texto</li>
+                        <li><strong>Button:</strong> Botones de acción</li>
+                        <li><strong>Switch/Toggle:</strong> Interruptores on/off</li>
+                        <li><strong>Checkbox:</strong> Selección múltiple</li>
+                        <li><strong>RadioButton:</strong> Selección única</li>
+                        <li><strong>Slider:</strong> Valores numéricos con rango</li>
+                        <li><strong>DatePicker/TimePicker:</strong> Selección de fechas/horas</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>📄 Controles de Visualización</h4>
+                    <ul>
+                        <li><strong>Label/TextView:</strong> Texto estático</li>
+                        <li><strong>ImageView:</strong> Visualización de imágenes</li>
+                        <li><strong>ProgressBar:</strong> Indicadores de progreso</li>
+                        <li><strong>WebView:</strong> Contenido web embebido</li>
+                        <li><strong>VideoView:</strong> Reproducción de video</li>
+                        <li><strong>MapView:</strong> Mapas interactivos</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>📋 Controles de Lista</h4>
+                    <ul>
+                        <li><strong>RecyclerView/UITableView:</strong> Listas eficientes</li>
+                        <li><strong>ListView:</strong> Listas simples</li>
+                        <li><strong>GridView:</strong> Cuadrículas</li>
+                        <li><strong>CollectionView:</strong> Layouts personalizados</li>
+                        <li><strong>ViewPager:</strong> Deslizamiento horizontal</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>📦 Contenedores</h4>
+                    <ul>
+                        <li><strong>ScrollView:</strong> Contenido desplazable</li>
+                        <li><strong>ConstraintLayout/AutoLayout:</strong> Layouts adaptativos</li>
+                        <li><strong>LinearLayout/VStack:</strong> Disposición lineal</li>
+                        <li><strong>FrameLayout:</strong> Apilamiento de vistas</li>
+                        <li><strong>TabBar/TabLayout:</strong> Navegación por pestañas</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Principios de Diseño de UI Móvil</h3>
+
+            <div class="highlight-box">
+                <h4>✨ Mejores Prácticas</h4>
+                <ul>
+                    <li><strong>Touch Targets:</strong> Mínimo 48x48 dp/pt para elementos táctiles</li>
+                    <li><strong>Jerarquía Visual:</strong> Usar tamaños, colores y espaciado para guiar al usuario</li>
+                    <li><strong>Feedback Visual:</strong> Respuesta inmediata a interacciones</li>
+                    <li><strong>Consistencia:</strong> Patrones de diseño coherentes en toda la app</li>
+                    <li><strong>Accesibilidad:</strong> Contraste adecuado, textos alternativos, soporte VoiceOver/TalkBack</li>
+                    <li><strong>Diseño Responsive:</strong> Adaptación a diferentes tamaños de pantalla</li>
+                    <li><strong>Espaciado:</strong> Usar padding y margin generoso (8dp/16dp/24dp)</li>
+                    <li><strong>Navegación Clara:</strong> Usuario siempre sabe dónde está y cómo volver</li>
+                </ul>
+            </div>
+
+            <h3>Ejemplos de Implementación</h3>
+
+            <div class="code-example"><!-- Ejemplo Android XML -->
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+    
+    <TextView
+        android:text="Nombre"
+        android:textSize="16sp"
+        android:textStyle="bold"/>
+    
+    <EditText
+        android:id="@+id/nombreInput"
+        android:hint="Ingrese su nombre"
+        android:inputType="textPersonName"/>
+    
+    <Button
+        android:id="@+id/btnEnviar"
+        android:text="Enviar"
+        android:layout_marginTop="16dp"/>
+</LinearLayout></div>
+
+            <div class="code-example">// Ejemplo SwiftUI (iOS)
+struct FormularioView: View {
+    @State private var nombre = ""
+    
+    var body: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            Text("Nombre")
+                .font(.headline)
+            
+            TextField("Ingrese su nombre", text: $nombre)
+                .textFieldStyle(RoundedBorderTextFieldStyle())
+            
+            Button("Enviar") {
+                // Acción del botón
+            }
+            .padding()
+            .background(Color.blue)
+            .foregroundColor(.white)
+            .cornerRadius(8)
+        }
+        .padding()
+    }
+}</div>
+
+            <div class="image-placeholder">
+                🖼️ Mockup: Ejemplos de Controles UI en Android e iOS
+            </div>
+        </div>
+
+        <!-- Guías de Estilo y Bibliotecas -->
+        <div class="content-section">
+            <h2>📚 Guías de Estilo y Bibliotecas de Componentes Visuales</h2>
+
+            <h3>Guías de Diseño Oficiales</h3>
+
+            <div class="highlight-box">
+                <h4>🤖 Material Design (Android)</h4>
+                <p><strong>Sistema de diseño creado por Google para Android y web.</strong></p>
+                
+                <p><strong>Principios fundamentales:</strong></p>
+                <ul>
+                    <li><strong>Material como metáfora:</strong> Inspirado en papel y tinta</li>
+                    <li><strong>Diseño audaz, gráfico e intencional:</strong> Tipografía clara, colores vibrantes</li>
+                    <li><strong>Movimiento con significado:</strong> Animaciones que guían la atención</li>
+                </ul>
+
+                <p><strong>Componentes principales:</strong></p>
+                <ul>
+                    <li>Material Buttons (Text, Outlined, Contained, FAB)</li>
+                    <li>Cards con elevación y sombras</li>
+                    <li>Bottom Navigation y Navigation Drawer</li>
+                    <li>Snackbars y Dialogs</li>
+                    <li>Text Fields con estados de error/éxito</li>
+                    <li>App Bars (Top y Bottom)</li>
+                    <li>Chips para selección y filtros</li>
+                </ul>
+
+                <p><strong>Material Design 3 (Material You):</strong></p>
+                <ul>
+                    <li>Personalización dinámica de colores</li>
+                    <li>Temas adaptativos al contenido</li>
+                    <li>Soporte para modo oscuro
         <div class="content-section">
             <h2>🔐 Requisitos Fundamentales de la Aplicación</h2>
             
@@ -387,7 +979,516 @@
                 🖼️ Diagrama: Arquitectura de Aplicación Móvil con Login y Base de Datos
             </div>
         </div>
+        <!-- Arquitecturas y Patrones de Diseño -->
+        <div class="content-section">
+            <h2>🏗️ Arquitecturas y Patrones de Diseño</h2>
 
+            <h3>Patrones de Arquitectura Móvil</h3>
+            <p>Los patrones de arquitectura ayudan a organizar el código de manera escalable y mantenible:</p>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h4>🔷 MVC (Model-View-Controller)</h4>
+                    <p><strong>Estructura tradicional de tres capas:</strong></p>
+                    <ul>
+                        <li><strong>Model:</strong> Lógica de negocio y datos</li>
+                        <li><strong>View:</strong> Interfaz de usuario</li>
+                        <li><strong>Controller:</strong> Intermediario entre Model y View</li>
+                    </ul>
+                    <p><strong>Ventajas:</strong> Separación clara, fácil de entender</p>
+                    <p><strong>Uso:</strong> iOS tradicional (UIKit)</p>
+                </div>
+
+                <div class="card">
+                    <h4>🔶 MVVM (Model-View-ViewModel)</h4>
+                    <p><strong>Patrón moderno con data binding:</strong></p>
+                    <ul>
+                        <li><strong>Model:</strong> Datos y lógica de negocio</li>
+                        <li><strong>View:</strong> UI declarativa</li>
+                        <li><strong>ViewModel:</strong> Prepara datos para la vista</li>
+                    </ul>
+                    <p><strong>Ventajas:</strong> Testeable, reactividad, separación UI/lógica</p>
+                    <p><strong>Uso:</strong> Android (Jetpack), SwiftUI, Flutter</p>
+                </div>
+
+                <div class="card">
+                    <h4>🔸 MVP (Model-View-Presenter)</h4>
+                    <p><strong>Variante de MVC más testeable:</strong></p>
+                    <ul>
+                        <li><strong>Model:</strong> Gestión de datos</li>
+                        <li><strong>View:</strong> UI pasiva (solo muestra)</li>
+                        <li><strong>Presenter:</strong> Lógica de presentación</li>
+                    </ul>
+                    <p><strong>Ventajas:</strong> Altamente testeable, View simple</p>
+                    <p><strong>Uso:</strong> Android tradicional</p>
+                </div>
+
+                <div class="card">
+                    <h4>🔺 Clean Architecture</h4>
+                    <p><strong>Arquitectura en capas concéntricas:</strong></p>
+                    <ul>
+                        <li><strong>Entities:</strong> Objetos de negocio</li>
+                        <li><strong>Use Cases:</strong> Reglas de aplicación</li>
+                        <li><strong>Interface Adapters:</strong> Conversores</li>
+                        <li><strong>Frameworks:</strong> UI, DB, APIs</li>
+                    </ul>
+                    <p><strong>Ventajas:</strong> Independencia, escalabilidad</p>
+                </div>
+            </div>
+
+            <h3>Patrones de Diseño Comunes</h3>
+
+            <div class="highlight-box">
+                <h4>📋 Patrones Creacionales</h4>
+                <ul>
+                    <li><strong>Singleton:</strong> Una sola instancia global (ej: gestor de base de datos)</li>
+                    <li><strong>Factory:</strong> Creación de objetos sin especificar clase exacta</li>
+                    <li><strong>Builder:</strong> Construcción paso a paso de objetos complejos</li>
+                </ul>
+            </div>
+
+            <div class="highlight-box">
+                <h4>🔗 Patrones Estructurales</h4>
+                <ul>
+                    <li><strong>Adapter:</strong> Compatibilidad entre interfaces incompatibles</li>
+                    <li><strong>Decorator:</strong> Añadir funcionalidad sin modificar código</li>
+                    <li><strong>Facade:</strong> Interfaz simplificada para sistema complejo</li>
+                </ul>
+            </div>
+
+            <div class="highlight-box">
+                <h4>⚡ Patrones de Comportamiento</h4>
+                <ul>
+                    <li><strong>Observer:</strong> Notificación automática de cambios (ej: LiveData, Combine)</li>
+                    <li><strong>Strategy:</strong> Algoritmos intercambiables</li>
+                    <li><strong>Repository:</strong> Abstracción de fuentes de datos</li>
+                </ul>
+            </div>
+
+            <h3>Ejemplo de Implementación MVVM</h3>
+
+            <div class="code-example">// Ejemplo MVVM en Kotlin (Android)
+
+// Model
+data class Usuario(
+    val id: Int,
+    val nombre: String,
+    val email: String
+)
+
+// ViewModel
+class UsuarioViewModel : ViewModel() {
+    private val _usuarios = MutableLiveData<List<Usuario>>()
+    val usuarios: LiveData<List<Usuario>> = _usuarios
+    
+    fun cargarUsuarios() {
+        viewModelScope.launch {
+            val data = repository.obtenerUsuarios()
+            _usuarios.value = data
+        }
+    }
+}
+
+// View (Activity/Fragment)
+class UsuarioActivity : AppCompatActivity() {
+    private val viewModel: UsuarioViewModel by viewModels()
+    
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        
+        viewModel.usuarios.observe(this) { usuarios ->
+            // Actualizar UI
+            adapter.submitList(usuarios)
+        }
+        
+        viewModel.cargarUsuarios()
+    }
+}</div>
+
+            <div class="image-placeholder">
+                🖼️ Diagrama: Comparativa de Arquitecturas MVC, MVP, MVVM y Clean
+            </div>
+        </div>
+
+        <!-- Herramientas de Control de Versiones -->
+        <div class="content-section">
+            <h2>🔄 Herramientas de Control de Versiones</h2>
+
+            <h3>Git - Sistema de Control de Versiones Distribuido</h3>
+            <p>Git es la herramienta estándar de la industria para control de versiones en desarrollo móvil.</p>
+
+            <div class="highlight-box">
+                <h4>📦 Comandos Básicos de Git</h4>
+                <div class="code-example"># Inicializar repositorio
+git init
+
+# Clonar repositorio existente
+git clone https://github.com/usuario/proyecto.git
+
+# Ver estado de archivos
+git status
+
+# Añadir archivos al staging
+git add .
+git add archivo.kt
+
+# Commit de cambios
+git commit -m "Descripción del cambio"
+
+# Subir cambios al remoto
+git push origin main
+
+# Obtener cambios del remoto
+git pull origin main
+
+# Crear nueva rama
+git checkout -b feature/nueva-funcionalidad
+
+# Cambiar entre ramas
+git checkout main
+
+# Fusionar ramas
+git merge feature/nueva-funcionalidad</div>
+            </div>
+
+            <h3>Plataformas de Alojamiento de Repositorios</h3>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h4>🐙 GitHub</h4>
+                    <p><strong>Plataforma más popular para desarrollo colaborativo</strong></p>
+                    <ul>
+                        <li>Repositorios públicos y privados</li>
+                        <li>GitHub Actions (CI/CD)</li>
+                        <li>Pull Requests y Code Review</li>
+                        <li>Issues y Project Management</li>
+                        <li>GitHub Pages para documentación</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>🦊 GitLab</h4>
+                    <p><strong>Plataforma DevOps completa</strong></p>
+                    <ul>
+                        <li>CI/CD integrado</li>
+                        <li>Auto DevOps</li>
+                        <li>Container Registry</li>
+                        <li>Opción self-hosted</li>
+                        <li>Wiki y snippets</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>🔷 Bitbucket</h4>
+                    <p><strong>Integración con Atlassian</strong></p>
+                    <ul>
+                        <li>Integración con Jira</li>
+                        <li>Pipelines CI/CD</li>
+                        <li>Repositorios privados gratuitos</li>
+                        <li>Confluence para documentación</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>☁️ Azure DevOps</h4>
+                    <p><strong>Plataforma de Microsoft</strong></p>
+                    <ul>
+                        <li>Azure Repos</li>
+                        <li>Azure Pipelines</li>
+                        <li>Integración con Visual Studio</li>
+                        <li>Boards para gestión ágil</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Estrategias de Branching</h3>
+
+            <div class="highlight-box">
+                <h4>🌿 Git Flow</h4>
+                <p><strong>Modelo de branching para proyectos con releases:</strong></p>
+                <ul>
+                    <li><strong>main/master:</strong> Código de producción estable</li>
+                    <li><strong>develop:</strong> Rama de desarrollo principal</li>
+                    <li><strong>feature/*:</strong> Nuevas funcionalidades</li>
+                    <li><strong>release/*:</strong> Preparación de releases</li>
+                    <li><strong>hotfix/*:</strong> Correcciones urgentes de producción</li>
+                </ul>
+            </div>
+
+            <div class="highlight-box">
+                <h4>🚀 GitHub Flow</h4>
+                <p><strong>Modelo simplificado para despliegue continuo:</strong></p>
+                <ul>
+                    <li><strong>main:</strong> Siempre desplegable</li>
+                    <li><strong>feature branches:</strong> Desde main, merge via PR</li>
+                    <li>Deploy inmediato después del merge</li>
+                </ul>
+            </div>
+
+            <h3>Buenas Prácticas</h3>
+            <ul>
+                <li><strong>Commits atómicos:</strong> Un cambio lógico por commit</li>
+                <li><strong>Mensajes descriptivos:</strong> "Añade validación de email en login"</li>
+                <li><strong>.gitignore:</strong> Excluir archivos generados (build/, .gradle/, .DS_Store)</li>
+                <li><strong>Pull antes de Push:</strong> Evitar conflictos</li>
+                <li><strong>Code Reviews:</strong> Revisar código antes de mergear</li>
+                <li><strong>Tags para releases:</strong> Marcar versiones (v1.0.0, v1.1.0)</li>
+            </ul>
+
+            <div class="code-example"># Ejemplo .gitignore para Android
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+
+# Ejemplo .gitignore para iOS
+*.xcuserstate
+xcuserdata/
+DerivedData/
+Pods/
+*.ipa
+*.dSYM.zip</div>
+
+            <div class="image-placeholder">
+                🖼️ Diagrama: Flujo de Trabajo Git Flow vs GitHub Flow
+            </div>
+        </div>
+
+        <!-- Persistencia y Acceso a Datos -->
+        <div class="content-section">
+            <h2>💾 Persistencia y Acceso a Datos</h2>
+
+            <h3>Tipos de Almacenamiento en Dispositivos Móviles</h3>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h4>📝 SharedPreferences / UserDefaults</h4>
+                    <p><strong>Almacenamiento clave-valor simple</strong></p>
+                    <ul>
+                        <li>Datos primitivos (String, Int, Boolean)</li>
+                        <li>Configuraciones de la app</li>
+                        <li>Preferencias del usuario</li>
+                        <li>Tokens de sesión</li>
+                    </ul>
+                    <p><strong>Ejemplo de uso:</strong> Tema oscuro/claro, idioma seleccionado</p>
+                </div>
+
+                <div class="card">
+                    <h4>📁 Almacenamiento de Archivos</h4>
+                    <p><strong>Sistema de archivos del dispositivo</strong></p>
+                    <ul>
+                        <li><strong>Internal Storage:</strong> Privado de la app</li>
+                        <li><strong>External Storage:</strong> Compartido (SD card)</li>
+                        <li>Imágenes, videos, documentos</li>
+                        <li>Archivos de caché</li>
+                    </ul>
+                    <p><strong>Ejemplo de uso:</strong> Fotos descargadas, archivos PDF</p>
+                </div>
+
+                <div class="card">
+                    <h4>🗄️ SQLite</h4>
+                    <p><strong>Base de datos relacional embebida</strong></p>
+                    <ul>
+                        <li>Relaciones entre tablas</li>
+                        <li>Consultas SQL complejas</li>
+                        <li>Transacciones ACID</li>
+                        <li>No requiere servidor</li>
+                    </ul>
+                    <p><strong>Ejemplo de uso:</strong> Lista de contactos, historial de transacciones</p>
+                </div>
+
+                <div class="card">
+                    <h4>☁️ Almacenamiento en la Nube</h4>
+                    <p><strong>Datos sincronizados en servidores remotos</strong></p>
+                    <ul>
+                        <li>Firebase Realtime Database</li>
+                        <li>Firebase Firestore</li>
+                        <li>AWS DynamoDB</li>
+                        <li>APIs REST propias</li>
+                    </ul>
+                    <p><strong>Ejemplo de uso:</strong> Sincronización entre dispositivos</p>
+                </div>
+            </div>
+
+            <h3>Room Database (Android)</h3>
+            <div class="highlight-box">
+                <p><strong>Capa de abstracción sobre SQLite que facilita el manejo de bases de datos locales</strong></p>
+                
+                <h4>Componentes principales:</h4>
+                <ul>
+                    <li><strong>Entity:</strong> Clase que representa una tabla</li>
+                    <li><strong>DAO (Data Access Object):</strong> Interface con métodos de acceso</li>
+                    <li><strong>Database:</strong> Clase abstracta que configura la BD</li>
+                </ul>
+
+                <div class="code-example">// Entity
+@Entity(tableName = "usuarios")
+data class Usuario(
+    @PrimaryKey(autoGenerate = true)
+    val id: Int = 0,
+    @ColumnInfo(name = "nombre")
+    val nombre: String,
+    val email: String
+)
+
+// DAO
+@Dao
+interface UsuarioDao {
+    @Query("SELECT * FROM usuarios")
+    fun obtenerTodos(): Flow<List<Usuario>>
+    
+    @Insert
+    suspend fun insertar(usuario: Usuario)
+    
+    @Update
+    suspend fun actualizar(usuario: Usuario)
+    
+    @Delete
+    suspend fun eliminar(usuario: Usuario)
+}
+
+// Database
+@Database(entities = [Usuario::class], version = 1)
+abstract class AppDatabase : RoomDatabase() {
+    abstract fun usuarioDao(): UsuarioDao
+}</div>
+            </div>
+
+            <h3>Core Data (iOS)</h3>
+            <div class="highlight-box">
+                <p><strong>Framework de persistencia de Apple para gestión de objetos y datos</strong></p>
+                
+                <h4>Características principales:</h4>
+                <ul>
+                    <li>Gráfico de objetos persistentes</li>
+                    <li>Gestión automática de memoria</li>
+                    <li>Soporte para iCloud sync</li>
+                    <li>Queries con NSPredicate</li>
+                </ul>
+
+                <div class="code-example">// Ejemplo Core Data en Swift
+import CoreData
+
+// Guardar datos
+func guardarUsuario(nombre: String, email: String) {
+    let context = persistentContainer.viewContext
+    let usuario = Usuario(context: context)
+    usuario.nombre = nombre
+    usuario.email = email
+    
+    do {
+        try context.save()
+    } catch {
+        print("Error al guardar: \(error)")
+    }
+}
+
+// Obtener datos
+func obtenerUsuarios() -> [Usuario] {
+    let context = persistentContainer.viewContext
+    let fetchRequest: NSFetchRequest<Usuario> = Usuario.fetchRequest()
+    
+    do {
+        return try context.fetch(fetchRequest)
+    } catch {
+        print("Error al obtener: \(error)")
+        return []
+    }
+}</div>
+            </div>
+
+            <h3>Firebase Firestore</h3>
+            <div class="highlight-box">
+                <p><strong>Base de datos NoSQL en la nube con sincronización en tiempo real</strong></p>
+                
+                <h4>Ventajas:</h4>
+                <ul>
+                    <li>Sincronización automática offline</li>
+                    <li>Escalabilidad automática</li>
+                    <li>Consultas en tiempo real</li>
+                    <li>Integración con Firebase Auth</li>
+                </ul>
+
+                <div class="code-example">// Ejemplo Firebase Firestore (JavaScript)
+import { initializeApp } from 'firebase/app';
+import { getFirestore, collection, addDoc, getDocs } from 'firebase/firestore';
+
+const db = getFirestore(app);
+
+// Guardar documento
+async function guardarUsuario(nombre, email) {
+    try {
+        const docRef = await addDoc(collection(db, "usuarios"), {
+            nombre: nombre,
+            email: email,
+            fechaCreacion: new Date()
+        });
+        console.log("Usuario guardado con ID:", docRef.id);
+    } catch (e) {
+        console.error("Error:", e);
+    }
+}
+
+// Obtener documentos
+async function obtenerUsuarios() {
+    const querySnapshot = await getDocs(collection(db, "usuarios"));
+    querySnapshot.forEach((doc) => {
+        console.log(doc.id, " => ", doc.data());
+    });
+}</div>
+            </div>
+
+            <h3>Patrón Repository</h3>
+            <p>Abstracción que separa la lógica de acceso a datos del resto de la aplicación:</p>
+
+            <div class="code-example">// Ejemplo Repository Pattern (Kotlin)
+class UsuarioRepository(
+    private val localDataSource: UsuarioDao,
+    private val remoteDataSource: ApiService
+) {
+    // Obtener datos con estrategia offline-first
+    fun obtenerUsuarios(): Flow<List<Usuario>> = flow {
+        // Primero emitir datos locales
+        emit(localDataSource.obtenerTodos().first())
+        
+        // Luego actualizar desde red
+        try {
+            val usuariosRemotos = remoteDataSource.getUsuarios()
+            localDataSource.insertarTodos(usuariosRemotos)
+            emit(usuariosRemotos)
+        } catch (e: Exception) {
+            // Si falla, mantener datos locales
+        }
+    }
+    
+    suspend fun guardarUsuario(usuario: Usuario) {
+        localDataSource.insertar(usuario)
+        remoteDataSource.postUsuario(usuario)
+    }
+}</div>
+
+            <h3>Estrategias de Sincronización</h3>
+            <ul>
+                <li><strong>Online-First:</strong> Prioriza datos de la red, fallback a caché</li>
+                <li><strong>Offline-First:</strong> Muestra caché inmediatamente, actualiza en background</li>
+                <li><strong>Sync on Connect:</strong> Sincroniza cuando se detecta conexión</li>
+                <li><strong>Conflict Resolution:</strong> Estrategias para resolver conflictos (last-write-wins, merge)</li>
+            </ul>
+
+            <div class="image-placeholder">
+                🖼️ Diagrama: Arquitectura de Persistencia con Repository Pattern
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>📝 Requisitos Fundamentales de la Aplicación</h2>
+
+        </div>
+        </div>
         <!-- Gestión de Sensores -->
         <div class="content-section">
             <h2>📡 Gestión de Sensores Móviles</h2>
@@ -397,68 +1498,245 @@
 
             <div class="grid-2">
                 <div class="card">
+                    <h4>🧭 Sensores de Movimiento</h4>
+                    <ul>
+                        <li><strong>Acelerómetro:</strong> Detecta aceleración en 3 ejes</li>
+                        <li><strong>Giroscopio:</strong> Mide orientación y rotación</li>
+                        <li><strong>Magnetómetro:</strong> Detecta campo magnético (brújula)</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>🌍 Sensores de Posición</h4>
+                    <ul>
+                        <li><strong>GPS:</strong> Ubicación geográfica</li>
+                        <li><strong>GLONASS/Galileo:</strong> Sistemas de navegación</li>
+                        <li><strong>Barómetro:</strong> Presión atmosférica y altitud</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>🎥 Sensores Multimedia</h4>
+                    <ul>
+                        <li><strong>Cámara:</strong> Captura de imágenes y video</li>
+                        <li><strong>Micrófono:</strong> Captura de audio</li>
+                        <li><strong>Sensor de luz ambiente:</strong> Ajuste de brillo</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>👆 Sensores de Interacción</h4>
+                    <ul>
+                        <li><strong>Pantalla táctil:</strong> Entrada multitáctil</li>
+                        <li><strong>Sensor de proximidad:</strong> Detecta objetos cercanos</li>
+                        <li><strong>Sensor de huellas:</strong> Autenticación biométrica</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Proceso de Gestión de Sensores</h3>
+            
+            <p><strong>1. Habilitación de Sensores:</strong></p>
+            <p>Antes de utilizar un sensor, es necesario solicitar los permisos correspondientes en el archivo de configuración de la aplicación y verificar la disponibilidad del hardware.</p>
+
+            <div class="code-example">// Ejemplo: Solicitar permiso de ubicación
+if (navigator.geolocation) {
+    navigator.geolocation.getCurrentPosition(
+        (position) => {
+            console.log('Latitud:', position.coords.latitude);
+            console.log('Longitud:', position.coords.longitude);
+        },
+        (error) => {
+            console.error('Error:', error);
+        }
+    );
+}</div>
+
+            <p><strong>2. Obtención de Datos:</strong></p>
+            <p>Una vez habilitado el sensor, se pueden obtener datos mediante APIs específicas.</p>
+
+            <div class="code-example">// Ejemplo: Lectura del acelerómetro
+window.addEventListener('devicemotion', (event) => {
+    const accel = event.accelerationIncludingGravity;
+    console.log(`X: ${accel.x}, Y: ${accel.y}, Z: ${accel.z}`);
+});</div>
+
+            <p><strong>3. Procesamiento de Información:</strong></p>
+            <p>Los datos crudos del sensor deben ser procesados y convertidos en información útil para la aplicación.</p>
+
+            <div class="image-placeholder">
+                🖼️ Diagrama: Flujo de Procesamiento de Datos de Sensores
+            </div>
+        </div>
+
+        <!-- Servicios y Notificaciones -->
+        <div class="content-section">
+            <h2>🔔 Servicios y Notificaciones en Apps</h2>
+
+            <h3>Tareas en Segundo Plano</h3>
+            <p>Las aplicaciones móviles pueden ejecutar procesos en segundo plano incluso cuando la app no está en primer plano:</p>
+            <ul>
+                <li>Sincronización de datos periódica</li>
+                <li>Monitoreo de ubicación en tiempo real</li>
+                <li>Reproducción de audio</li>
+                <li>Procesamiento de notificaciones push</li>
+                <li>Actualización de widgets</li>
+            </ul>
+
+            <h3>Sistema de Notificaciones</h3>
+            <p>Las notificaciones permiten comunicarse con el usuario incluso cuando la aplicación está cerrada:</p>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h4>📱 Notificaciones Locales</h4>
+                    <p>Generadas por la propia aplicación. Útiles para recordatorios y alarmas.</p>
+                </div>
+
+                <div class="card">
+                    <h4>☁️ Notificaciones Push</h4>
+                    <p>Enviadas desde un servidor remoto. Ideales para actualizaciones en tiempo real.</p>
+                </div>
+            </div>
+
+            <h3>Servicios de Cómputo en la Nube</h3>
+            <p>Para el desarrollo de aplicaciones móviles modernas, los servicios cloud son esenciales:</p>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h4>☁️ Firebase (Google)</h4>
+                    <ul>
+                        <li>Authentication</li>
+                        <li>Realtime Database</li>
+                        <li>Cloud Storage</li>
+                        <li>Cloud Functions</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>☁️ AWS Mobile</h4>
+                    <ul>
+                        <li>Amplify Framework</li>
+                        <li>Cognito</li>
+                        <li>S3 Storage</li>
+                        <li>Lambda Functions</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="image-placeholder">
+                🖼️ Diagrama: Arquitectura de Servicios en la Nube
+            </div>
+        </div>
+
+        <!-- Librerías y Toolkits -->
+        <div class="content-section">
+            <h2>🛠️ Librerías y Toolkits para Desarrollo Móvil</h2>
+
+            <h3>Frameworks de Desarrollo Híbrido</h3>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h4>⚛️ React Native</h4>
+                    <p>Framework de Facebook para crear apps nativas con React.</p>
+                </div>
+
+                <div class="card">
+                    <h4>📱 Ionic Framework</h4>
+                    <p>Framework basado en web components para apps híbridas.</p>
+                </div>
+
+                <div class="card">
+                    <h4>🎯 Flutter</h4>
+                    <p>SDK de Google con lenguaje Dart para apps multiplataforma.</p>
+                </div>
+
+                <div class="card">
+                    <h4>📲 Xamarin</h4>
+                    <p>Plataforma de Microsoft para desarrollo con C# y .NET.</p>
+                </div>
+            </div>
+
+            <div class="image-placeholder">
+                🖼️ Comparativa: Frameworks de Desarrollo Móvil
+            </div>
+        </div>
+
+        <!-- Depuración y Seguridad -->
+        <div class="content-section">
+            <h2>🐛 Depuración y Seguridad en Apps</h2>
+
+            <h3>Herramientas de Depuración</h3>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h4>🔍 Chrome DevTools</h4>
+                    <p>Para apps híbridas y PWAs. Inspección y debug completo.</p>
+                </div>
+
+                <div class="card">
+                    <h4>🔧 Android Studio Debugger</h4>
+                    <p>Debugger completo para apps Android.</p>
+                </div>
+
+                <div class="card">
+                    <h4>🍎 Xcode Instruments</h4>
+                    <p>Suite de herramientas de Apple para profiling.</p>
+                </div>
+
+                <div class="card">
+                    <h4>📱 React Native Debugger</h4>
+                    <p>Herramienta standalone para React Native.</p>
+                </div>
+            </div>
+
+            <h3>Mecanismos de Seguridad</h3>
+
+            <p><strong>🔒 Gestión de Permisos:</strong></p>
+            <ul>
+                <li>Ubicación (GPS)</li>
+                <li>Cámara y micrófono</li>
+                <li>Contactos y calendario</li>
+                <li>Almacenamiento externo</li>
+            </ul>
+
+            <p><strong>🔐 Cifrado y Autenticación:</strong></p>
+            <ul>
+                <li><strong>HTTPS:</strong> Comunicaciones cifradas</li>
+                <li><strong>Tokens JWT:</strong> Autenticación sin estado</li>
+                <li><strong>OAuth 2.0:</strong> Autorización de terceros</li>
+                <li><strong>Biometría:</strong> Huellas y reconocimiento facial</li>
+            </ul>
+
+            <div class="image-placeholder">
+                🖼️ Diagrama: Arquitectura de Seguridad en Apps
+            </div>
+        </div>
+
+        <!-- Empaquetado y Despliegue -->
+        <div class="content-section">
+            <h2>📦 Herramientas para Empaquetado y Despliegue</h2>
+
+            <h3>Tipos de Empaquetado</h3>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h4>📱 APK (Android Package)</h4>
+                    <p>Formato de paquete para aplicaciones Android.</p>
+                </div>
+
+                <div class="card">
                     <h4>🍎 IPA (iOS App Store Package)</h4>
-                    <p>Formato de paquete para aplicaciones iOS. Requiere certificados de Apple para distribución.</p>
+                    <p>Formato de paquete para aplicaciones iOS.</p>
                 </div>
 
                 <div class="card">
                     <h4>📦 AAB (Android App Bundle)</h4>
-                    <p>Formato moderno de Google que optimiza el tamaño de descarga generando APKs específicos por dispositivo.</p>
+                    <p>Formato moderno de Google que optimiza descargas.</p>
                 </div>
 
                 <div class="card">
                     <h4>🌐 PWA (Progressive Web App)</h4>
-                    <p>Aplicaciones web que se pueden instalar sin tiendas de aplicaciones. Compatible con múltiples plataformas.</p>
-                </div>
-            </div>
-
-            <h3>Procedimientos de Empaquetado</h3>
-
-            <p><strong>Para Android (APK/AAB):</strong></p>
-            <div class="code-example">// Construcción de APK de producción
-./gradlew assembleRelease
-
-// Construcción de App Bundle
-./gradlew bundleRelease
-
-// Firma del APK
-jarsigner -verbose -sigalg SHA256withRSA \
-  -digestalg SHA-256 -keystore my-key.keystore \
-  app-release-unsigned.apk alias_name</div>
-
-            <p><strong>Para iOS (IPA):</strong></p>
-            <div class="code-example">// Construcción desde Xcode
-xcodebuild -workspace App.xcworkspace \
-  -scheme App -configuration Release \
-  -archivePath App.xcarchive archive
-
-// Exportar IPA
-xcodebuild -exportArchive \
-  -archivePath App.xcarchive \
-  -exportPath ./build \
-  -exportOptionsPlist exportOptions.plist</div>
-
-            <h3>Diferencias entre Herramientas</h3>
-
-            <div class="grid-2">
-                <div class="card">
-                    <h4>⚙️ Gradle (Android)</h4>
-                    <p>Sistema de compilación para Android. Gestiona dependencias, variantes de compilación y tareas de build.</p>
-                </div>
-
-                <div class="card">
-                    <h4>🔨 Xcode (iOS)</h4>
-                    <p>IDE oficial de Apple. Incluye compilador, debugger y herramientas de distribución integradas.</p>
-                </div>
-
-                <div class="card">
-                    <h4>📲 Expo (React Native)</h4>
-                    <p>Plataforma que simplifica el desarrollo y distribución de apps React Native sin configuración nativa.</p>
-                </div>
-
-                <div class="card">
-                    <h4>⚡ Capacitor/Cordova</h4>
-                    <p>Puentes que permiten empaquetar aplicaciones web como apps nativas con acceso a APIs del dispositivo.</p>
+                    <p>Aplicaciones web instalables sin tiendas.</p>
                 </div>
             </div>
 
@@ -469,19 +1747,11 @@ xcodebuild -exportArchive \
                 <li><strong>Google Play Console:</strong> Gestión de apps Android</li>
                 <li><strong>App Store Connect:</strong> Gestión de apps iOS</li>
                 <li><strong>TestFlight:</strong> Beta testing para iOS</li>
-                <li><strong>Firebase App Distribution:</strong> Distribución de versiones beta</li>
-            </ul>
-
-            <p><strong>🔄 Integración Continua (CI/CD):</strong></p>
-            <ul>
-                <li><strong>Fastlane:</strong> Automatización de builds y releases</li>
-                <li><strong>GitHub Actions:</strong> Workflows automatizados</li>
-                <li><strong>Bitrise:</strong> CI/CD especializado en mobile</li>
-                <li><strong>CircleCI:</strong> Integración continua en la nube</li>
+                <li><strong>Firebase App Distribution:</strong> Distribución beta</li>
             </ul>
 
             <div class="image-placeholder">
-                🖼️ Flujo: Proceso de Empaquetado y Distribución de Apps
+                🖼️ Flujo: Proceso de Empaquetado y Distribución
             </div>
         </div>
 
@@ -499,8 +1769,6 @@ xcodebuild -exportArchive \
                         <li>Cuenta de desarrollador ($25 único)</li>
                         <li>APK o AAB firmado</li>
                         <li>Política de privacidad</li>
-                        <li>Capturas de pantalla y descripción</li>
-                        <li>Cumplir con políticas de contenido</li>
                     </ul>
                 </div>
 
@@ -509,63 +1777,10 @@ xcodebuild -exportArchive \
                     <p><strong>Requisitos:</strong></p>
                     <ul>
                         <li>Apple Developer Program ($99/año)</li>
-                        <li>IPA firmado con certificado válido</li>
+                        <li>IPA firmado con certificado</li>
                         <li>Revisión manual de Apple</li>
-                        <li>Cumplir Human Interface Guidelines</li>
-                        <li>Política de privacidad obligatoria</li>
                     </ul>
                 </div>
-            </div>
-
-            <p><strong>📋 Políticas Comunes:</strong></p>
-            <ul>
-                <li>No contenido ilegal o dañino</li>
-                <li>Respetar propiedad intelectual</li>
-                <li>Transparencia en compras in-app</li>
-                <li>Protección de datos del usuario</li>
-                <li>Funcionalidad completa (no demos)</li>
-            </ul>
-
-            <h3>Canales de Distribución</h3>
-
-            <p><strong>🏬 Tiendas Oficiales:</strong></p>
-            <ul>
-                <li><strong>Google Play Store:</strong> Principal tienda Android (180+ países)</li>
-                <li><strong>Apple App Store:</strong> Única tienda oficial iOS</li>
-                <li><strong>Microsoft Store:</strong> Apps Windows y Windows Phone</li>
-                <li><strong>Amazon Appstore:</strong> Para dispositivos Amazon y Android</li>
-            </ul>
-
-            <p><strong>🌍 Tiendas Alternativas:</strong></p>
-            <ul>
-                <li><strong>Samsung Galaxy Store:</strong> Tienda para dispositivos Samsung</li>
-                <li><strong>Huawei AppGallery:</strong> Tienda alternativa en mercados sin Google</li>
-                <li><strong>F-Droid:</strong> Tienda de apps Android de código abierto</li>
-                <li><strong>APKPure:</strong> Distribución alternativa de APKs</li>
-            </ul>
-
-            <p><strong>🔓 Distribución Directa:</strong></p>
-            <ul>
-                <li><strong>Web Download:</strong> Descargar APK desde sitio web (Android)</li>
-                <li><strong>Enterprise Distribution:</strong> Distribución interna (iOS)</li>
-                <li><strong>PWA:</strong> Instalación desde navegador</li>
-            </ul>
-
-            <h3>Escenarios de Uso</h3>
-
-            <div class="highlight-box">
-                <h4>📱 Lanzamiento Público</h4>
-                <p>Para apps comerciales destinadas al público general, se recomienda publicar en Google Play Store y App Store simultáneamente para maximizar el alcance.</p>
-            </div>
-
-            <div class="highlight-box">
-                <h4>🏢 Apps Empresariales</h4>
-                <p>Para aplicaciones internas de empresas, considerar distribución enterprise o MDM (Mobile Device Management) para control y seguridad adicionales.</p>
-            </div>
-
-            <div class="highlight-box">
-                <h4>🧪 Beta Testing</h4>
-                <p>Usar TestFlight (iOS), Google Play Beta (Android) o Firebase App Distribution para probar con usuarios antes del lanzamiento oficial.</p>
             </div>
 
             <h3>Tipos de Pruebas</h3>
@@ -574,32 +1789,59 @@ xcodebuild -exportArchive \
             <ul>
                 <li>Cualquiera puede inscribirse</li>
                 <li>Útil para detectar bugs en condiciones reales</li>
-                <li>Genera expectativa antes del lanzamiento</li>
-                <li>Riesgo de exposición prematura</li>
             </ul>
 
             <p><strong>🔒 Pruebas Cerradas (Closed Beta):</strong></p>
             <ul>
                 <li>Grupo limitado de testers invitados</li>
                 <li>Mayor control sobre feedback</li>
-                <li>Ideal para funcionalidades sensibles</li>
-                <li>Mejora la calidad antes del beta público</li>
-            </ul>
-
-            <p><strong>🏢 Pruebas Internas (Internal Testing):</strong></p>
-            <ul>
-                <li>Solo equipo de desarrollo y QA</li>
-                <li>Validación rápida de builds</li>
-                <li>Sin riesgo de exposición externa</li>
-                <li>Ciclos de desarrollo más ágiles</li>
             </ul>
 
             <div class="image-placeholder">
-                🖼️ Infografía: Proceso de Publicación en App Stores (Timeline y Pasos)
+                🖼️ Infografía: Proceso de Publicación en App Stores
             </div>
         </div>
 
+    </div>
+
+    <!-- Referencias (siempre al final) -->
+    <div class="referencias-section" id="referenciasSection">
+        <div class="referencias-container">
+            <h2>📚 Referencias</h2>
+            <ol>
+                <li>
+                    <strong>Google Developers.</strong> (2025). <em>Android Developers Documentation</em>. Documentación oficial de Android. Disponible en: <a href="https://developer.android.com" target="_blank">https://developer.android.com</a>
+                </li>
+                <li>
+                    <strong>Apple Inc.</strong> (2025). <em>Apple Developer Documentation</em>. Guías para desarrollo iOS. Disponible en: <a href="https://developer.apple.com/documentation" target="_blank">https://developer.apple.com/documentation</a>
+                </li>
+                <li>
+                    <strong>Meta Platforms, Inc.</strong> (2025). <em>React Native Documentation</em>. Documentación oficial. Disponible en: <a href="https://reactnative.dev/docs" target="_blank">https://reactnative.dev/docs</a>
+                </li>
+                <li>
+                    <strong>Ionic Framework.</strong> (2025). <em>Ionic Documentation</em>. Recursos para desarrollo híbrido. Disponible en: <a href="https://ionicframework.com/docs" target="_blank">https://ionicframework.com/docs</a>
+                </li>
+                <li>
+                    <strong>Google LLC.</strong> (2025). <em>Firebase Documentation</em>. Guías de integración Firebase. Disponible en: <a href="https://firebase.google.com/docs" target="_blank">https://firebase.google.com/docs</a>
+                </li>
+                <li>
+                    <strong>Mozilla Developer Network.</strong> (2025). <em>MDN Web Docs</em>. Documentación de APIs web. Disponible en: <a href="https://developer.mozilla.org" target="_blank">https://developer.mozilla.org</a>
+                </li>
+                <li>
+                    <strong>OWASP Foundation.</strong> (2025). <em>Mobile Security Project</em>. Guía de seguridad móvil. Disponible en: <a href="https://owasp.org/www-project-mobile-security" target="_blank">https://owasp.org/www-project-mobile-security</a>
+                </li>
+                <li>
+                    <strong>Google LLC.</strong> (2025). <em>Material Design Guidelines</em>. Principios de diseño. Disponible en: <a href="https://material.io/design" target="_blank">https://material.io/design</a>
+                </li>
+                <li>
+                    <strong>W3C.</strong> (2024). <em>Mobile Web Best Practices</em>. Estándares W3C. Disponible en: <a href="https://www.w3.org/TR/mwabp" target="_blank">https://www.w3.org/TR/mwabp</a>
+                </li>
+                <li>
+                    <strong>Amazon Web Services.</strong> (2025). <em>AWS Mobile Development</em>. Servicios cloud AWS. Disponible en: <a href="https://aws.amazon.com/mobile" target="_blank">https://aws.amazon.com/mobile</a>
+                </li>
+            </ol>
         </div>
+    </div>
 
     <script>
         // Simulated database (in-memory storage)
@@ -663,434 +1905,4 @@ xcodebuild -exportArchive \
         });
     </script>
 </body>
-</html><h4>🧭 Sensores de Movimiento</h4>
-                    <ul>
-                        <li><strong>Acelerómetro:</strong> Detecta aceleración en 3 ejes</li>
-                        <li><strong>Giroscopio:</strong> Mide orientación y rotación</li>
-                        <li><strong>Magnetómetro:</strong> Detecta campo magnético (brújula)</li>
-                    </ul>
-                </div>
-
-                <div class="card">
-                    <h4>🌍 Sensores de Posición</h4>
-                    <ul>
-                        <li><strong>GPS:</strong> Ubicación geográfica</li>
-                        <li><strong>GLONASS/Galileo:</strong> Sistemas de navegación</li>
-                        <li><strong>Barómetro:</strong> Presión atmosférica y altitud</li>
-                    </ul>
-                </div>
-
-                <div class="card">
-                    <h4>🎥 Sensores Multimedia</h4>
-                    <ul>
-                        <li><strong>Cámara:</strong> Captura de imágenes y video</li>
-                        <li><strong>Micrófono:</strong> Captura de audio</li>
-                        <li><strong>Sensor de luz ambiente:</strong> Ajuste de brillo</li>
-                    </ul>
-                </div>
-
-                <div class="card">
-                    <h4>👆 Sensores de Interacción</h4>
-                    <ul>
-                        <li><strong>Pantalla táctil:</strong> Entrada multitáctil</li>
-                        <li><strong>Sensor de proximidad:</strong> Detecta objetos cercanos</li>
-                        <li><strong>Sensor de huellas:</strong> Autenticación biométrica</li>
-                    </ul>
-                </div>
-            </div>
-
-            <h3>Proceso de Gestión de Sensores</h3>
-            
-            <p><strong>1. Habilitación de Sensores:</strong></p>
-            <p>Antes de utilizar un sensor, es necesario solicitar los permisos correspondientes en el archivo de configuración de la aplicación y verificar la disponibilidad del hardware.</p>
-
-            <div class="code-example">// Ejemplo: Solicitar permiso de ubicación en Android
-if (navigator.geolocation) {
-    navigator.geolocation.getCurrentPosition(
-        (position) => {
-            console.log('Latitud:', position.coords.latitude);
-            console.log('Longitud:', position.coords.longitude);
-        },
-        (error) => {
-            console.error('Error obteniendo ubicación:', error);
-        }
-    );
-}</div>
-
-            <p><strong>2. Obtención de Datos:</strong></p>
-            <p>Una vez habilitado el sensor, se pueden obtener datos mediante APIs específicas. Es importante gestionar los callbacks y eventos apropiadamente.</p>
-
-            <div class="code-example">// Ejemplo: Lectura del acelerómetro
-window.addEventListener('devicemotion', (event) => {
-    const accel = event.accelerationIncludingGravity;
-    console.log(`X: ${accel.x}, Y: ${accel.y}, Z: ${accel.z}`);
-});</div>
-
-            <p><strong>3. Procesamiento de Información:</strong></p>
-            <p>Los datos crudos del sensor deben ser procesados, filtrados y convertidos en información útil para la aplicación. Esto puede incluir calibración, eliminación de ruido y detección de patrones.</p>
-
-            <div class="image-placeholder">
-                🖼️ Diagrama: Flujo de Procesamiento de Datos de Sensores
-            </div>
-        </div>
-
-        <!-- Servicios y Notificaciones -->
-        <div class="content-section">
-            <h2>🔔 Servicios y Notificaciones en Apps</h2>
-
-            <h3>Tareas en Segundo Plano</h3>
-            <p>Las aplicaciones móviles pueden ejecutar procesos en segundo plano incluso cuando la app no está en primer plano. Esto es esencial para:</p>
-            <ul>
-                <li>Sincronización de datos periódica</li>
-                <li>Monitoreo de ubicación en tiempo real</li>
-                <li>Reproducción de audio</li>
-                <li>Procesamiento de notificaciones push</li>
-                <li>Actualización de widgets</li>
-            </ul>
-
-            <div class="code-example">// Ejemplo: Service Worker para operaciones en background
-if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js')
-        .then(reg => console.log('Service Worker registrado'))
-        .catch(err => console.error('Error:', err));
-}</div>
-
-            <h3>Sistema de Notificaciones</h3>
-            <p>Las notificaciones permiten comunicarse con el usuario incluso cuando la aplicación está cerrada. Existen varios tipos:</p>
-
-            <div class="grid-2">
-                <div class="card">
-                    <h4>📱 Notificaciones Locales</h4>
-                    <p>Generadas por la propia aplicación en el dispositivo. Útiles para recordatorios, alarmas y eventos programados.</p>
-                </div>
-
-                <div class="card">
-                    <h4>☁️ Notificaciones Push</h4>
-                    <p>Enviadas desde un servidor remoto. Ideales para actualizaciones en tiempo real, mensajes y alertas urgentes.</p>
-                </div>
-            </div>
-
-            <div class="code-example">// Ejemplo: Notificación local
-if ('Notification' in window) {
-    Notification.requestPermission().then(permission => {
-        if (permission === 'granted') {
-            new Notification('¡Hola!', {
-                body: 'Esta es una notificación de prueba',
-                icon: '/icon.png'
-            });
-        }
-    });
-}</div>
-
-            <h3>Proveedores de Contenido</h3>
-            <p>Los Content Providers permiten compartir datos entre aplicaciones de forma segura y estructurada. Son fundamentales para acceder a:</p>
-            <ul>
-                <li>Contactos del dispositivo</li>
-                <li>Calendario y eventos</li>
-                <li>Archivos multimedia (fotos, videos, música)</li>
-                <li>Mensajes SMS</li>
-            </ul>
-
-            <h3>Servicios de Cómputo en la Nube</h3>
-            <p>Para el desarrollo de aplicaciones móviles modernas, los servicios cloud son esenciales:</p>
-
-            <div class="grid-2">
-                <div class="card">
-                    <h4>☁️ Firebase (Google)</h4>
-                    <ul>
-                        <li>Authentication</li>
-                        <li>Realtime Database</li>
-                        <li>Cloud Storage</li>
-                        <li>Cloud Functions</li>
-                        <li>Push Notifications (FCM)</li>
-                    </ul>
-                </div>
-
-                <div class="card">
-                    <h4>☁️ AWS Mobile</h4>
-                    <ul>
-                        <li>Amplify Framework</li>
-                        <li>Cognito (autenticación)</li>
-                        <li>S3 (almacenamiento)</li>
-                        <li>Lambda (serverless)</li>
-                        <li>SNS (notificaciones)</li>
-                    </ul>
-                </div>
-
-                <div class="card">
-                    <h4>☁️ Azure Mobile Apps</h4>
-                    <ul>
-                        <li>App Service</li>
-                        <li>SQL Database</li>
-                        <li>Notification Hubs</li>
-                        <li>Functions</li>
-                        <li>Active Directory</li>
-                    </ul>
-                </div>
-
-                <div class="card">
-                    <h4>☁️ Servicios Adicionales</h4>
-                    <ul>
-                        <li>Supabase (alternativa Firebase)</li>
-                        <li>Parse Server</li>
-                        <li>Back4App</li>
-                        <li>OneSignal (notificaciones)</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="image-placeholder">
-                🖼️ Diagrama: Arquitectura de Servicios en la Nube para Apps Móviles
-            </div>
-        </div>
-
-        <!-- Librerías y Toolkits -->
-        <div class="content-section">
-            <h2>🛠️ Librerías y Toolkits para Desarrollo Móvil</h2>
-
-            <h3>Frameworks de Desarrollo Híbrido</h3>
-            
-            <div class="grid-2">
-                <div class="card">
-                    <h4>⚛️ React Native</h4>
-                    <p>Framework de Facebook para crear apps nativas con React. Permite compartir código entre iOS y Android.</p>
-                    <ul>
-                        <li>Componentes nativos</li>
-                        <li>Hot reload</li>
-                        <li>Gran ecosistema de librerías</li>
-                    </ul>
-                </div>
-
-                <div class="card">
-                    <h4>📱 Ionic Framework</h4>
-                    <p>Framework basado en web components para crear apps híbridas con HTML, CSS y JavaScript.</p>
-                    <ul>
-                        <li>Compatible con Angular, React, Vue</li>
-                        <li>Biblioteca de componentes UI</li>
-                        <li>Capacitor/Cordova para acceso nativo</li>
-                    </ul>
-                </div>
-
-                <div class="card">
-                    <h4>🎯 Flutter</h4>
-                    <p>SDK de Google que usa el lenguaje Dart para crear aplicaciones nativas multiplataforma.</p>
-                    <ul>
-                        <li>Rendimiento nativo</li>
-                        <li>UI personalizable</li>
-                        <li>Hot reload</li>
-                    </ul>
-                </div>
-
-                <div class="card">
-                    <h4>📲 Xamarin</h4>
-                    <p>Plataforma de Microsoft para desarrollo móvil con C# y .NET.</p>
-                    <ul>
-                        <li>Código compartido en C#</li>
-                        <li>Acceso completo a APIs nativas</li>
-                        <li>Integración con Visual Studio</li>
-                    </ul>
-                </div>
-            </div>
-
-            <h3>Librerías Especializadas</h3>
-
-            <p><strong>🗺️ Mapas y Geolocalización:</strong></p>
-            <ul>
-                <li><strong>Google Maps SDK:</strong> Integración de mapas interactivos</li>
-                <li><strong>Mapbox:</strong> Mapas personalizables</li>
-                <li><strong>Leaflet:</strong> Librería JavaScript para mapas</li>
-            </ul>
-
-            <p><strong>📊 Gráficos y Visualización:</strong></p>
-            <ul>
-                <li><strong>Chart.js:</strong> Gráficos responsivos</li>
-                <li><strong>D3.js:</strong> Visualizaciones de datos complejas</li>
-                <li><strong>Victory Native:</strong> Gráficos para React Native</li>
-            </ul>
-
-            <p><strong>🔐 Autenticación y Seguridad:</strong></p>
-            <ul>
-                <li><strong>Firebase Auth:</strong> Sistema de autenticación completo</li>
-                <li><strong>Auth0:</strong> Plataforma de identidad</li>
-                <li><strong>Passport.js:</strong> Middleware de autenticación</li>
-            </ul>
-
-            <p><strong>💬 Comunicación en Tiempo Real:</strong></p>
-            <ul>
-                <li><strong>Socket.io:</strong> WebSockets bidireccionales</li>
-                <li><strong>PubNub:</strong> Mensajería en tiempo real</li>
-                <li><strong>Stream:</strong> APIs para chat y feeds</li>
-            </ul>
-
-            <div class="image-placeholder">
-                🖼️ Comparativa: Frameworks de Desarrollo Móvil (Performance vs. Facilidad)
-            </div>
-        </div>
-
-        <!-- Depuración y Seguridad -->
-        <div class="content-section">
-            <h2>🐛 Depuración y Seguridad en Apps</h2>
-
-            <h3>Herramientas de Depuración</h3>
-
-            <div class="grid-2">
-                <div class="card">
-                    <h4>🔍 Chrome DevTools</h4>
-                    <p>Para apps híbridas y Progressive Web Apps. Permite inspeccionar elementos, debug JavaScript y analizar performance.</p>
-                </div>
-
-                <div class="card">
-                    <h4>🔧 Android Studio Debugger</h4>
-                    <p>Debugger completo para apps Android con breakpoints, inspección de variables y análisis de memoria.</p>
-                </div>
-
-                <div class="card">
-                    <h4>🍎 Xcode Instruments</h4>
-                    <p>Suite de herramientas de Apple para profiling de performance, detección de leaks y análisis de CPU.</p>
-                </div>
-
-                <div class="card">
-                    <h4>📱 React Native Debugger</h4>
-                    <p>Herramienta standalone para debugging de aplicaciones React Native con Redux DevTools integrado.</p>
-                </div>
-            </div>
-
-            <h3>Registros del Sistema (Logs)</h3>
-            <p>Los logs son fundamentales para identificar y solucionar problemas:</p>
-
-            <div class="code-example">// Niveles de logging
-console.log('Información general');
-console.info('Información importante');
-console.warn('Advertencia - posible problema');
-console.error('Error crítico');
-
-// Logging estructurado
-const logger = {
-    log: (level, message, data) => {
-        const timestamp = new Date().toISOString();
-        console.log(`[${timestamp}] ${level}: ${message}`, data);
-    }
-};</div>
-
-            <h3>Refactorización de Código</h3>
-            <p>Mejora continua del código sin alterar su funcionalidad:</p>
-            <ul>
-                <li><strong>Principio DRY:</strong> Don't Repeat Yourself - eliminar duplicación</li>
-                <li><strong>Separación de responsabilidades:</strong> Cada módulo una tarea específica</li>
-                <li><strong>Nomenclatura clara:</strong> Variables y funciones descriptivas</li>
-                <li><strong>Componentización:</strong> Dividir UI en componentes reutilizables</li>
-            </ul>
-
-            <h3>Mecanismos de Seguridad</h3>
-
-            <p><strong>🔒 Gestión de Permisos:</strong></p>
-            <p>Las apps deben solicitar permisos explícitamente para acceder a recursos sensibles:</p>
-            <ul>
-                <li>Ubicación (GPS)</li>
-                <li>Cámara y micrófono</li>
-                <li>Contactos y calendario</li>
-                <li>Almacenamiento externo</li>
-                <li>Notificaciones</li>
-            </ul>
-
-            <div class="code-example">// Ejemplo: Solicitud de permisos en runtime
-async function solicitarPermiso() {
-    const result = await navigator.permissions.query({
-        name: 'geolocation'
-    });
-    
-    if (result.state === 'granted') {
-        // Permiso concedido
-    } else if (result.state === 'prompt') {
-        // Solicitar permiso
-    } else {
-        // Permiso denegado
-    }
-}</div>
-
-            <p><strong>📁 Archivos de Configuración Seguros:</strong></p>
-            <ul>
-                <li>No incluir API keys en el código fuente</li>
-                <li>Usar variables de entorno</li>
-                <li>Cifrar archivos de configuración sensibles</li>
-                <li>Implementar .gitignore para excluir datos sensibles</li>
-            </ul>
-
-            <p><strong>🔐 Cifrado y Autenticación:</strong></p>
-            <ul>
-                <li><strong>HTTPS:</strong> Todas las comunicaciones cifradas</li>
-                <li><strong>Tokens JWT:</strong> Autenticación sin estado</li>
-                <li><strong>OAuth 2.0:</strong> Autorización de terceros</li>
-                <li><strong>Biometría:</strong> Huellas digitales y reconocimiento facial</li>
-            </ul>
-
-            <p><strong>🌐 Servicios Externos Seguros:</strong></p>
-            <ul>
-                <li>Validar certificados SSL/TLS</li>
-                <li>Implementar rate limiting</li>
-                <li>Usar API gateways</li>
-                <li>Sanitizar inputs del usuario</li>
-            </ul>
-
-            <div class="image-placeholder">
-                🖼️ Diagrama: Arquitectura de Seguridad en Apps Móviles
-            </div>
-        </div>
-
-        <!-- Empaquetado y Despliegue -->
-        <div class="content-section">
-            <h2>📦 Herramientas para Empaquetado y Despliegue</h2>
-
-            <h3>Tipos de Empaquetado</h3>
-
-            <div class="grid-2">
-                <div class="card">
-                    <h4>📱 APK (Android Package)</h4>
-                    <p>Formato de paquete para aplicaciones Android. Contiene el código compilado, recursos y metadatos.</p>
-                </div>
-                <!-- Referencias -->
-        <div class="content-section">
-            <h2>📚 Referencias</h2>
-            <div class="references">
-                <ol>
-                    <li>
-                        <strong>Google Developers - Android Development.</strong> (2025). <em>Android Developers Documentation</em>. Documentación oficial de Android, guías de desarrollo y mejores prácticas. Disponible en: <a href="https://developer.android.com">https://developer.android.com</a>
-                    </li>
-                    <li>
-                        <strong>Apple Inc.</strong> (2025). <em>Apple Developer Documentation</em>. Guías completas para desarrollo iOS, Swift y Human Interface Guidelines. Disponible en: <a href="https://developer.apple.com/documentation">https://developer.apple.com/documentation</a>
-                    </li>
-                    <li>
-                        <strong>Meta Platforms, Inc.</strong> (2025). <em>React Native Documentation</em>. Documentación oficial del framework React Native. Disponible en: <a href="https://reactnative.dev/docs">https://reactnative.dev/docs</a>
-                    </li>
-                    <li>
-                        <strong>Ionic Framework.</strong> (2025). <em>Ionic Documentation</em>. Recursos para desarrollo con Ionic, Capacitor y web components. Disponible en: <a href="https://ionicframework.com/docs">https://ionicframework.com/docs</a>
-                    </li>
-                    <li>
-                        <strong>Google LLC.</strong> (2025). <em>Firebase Documentation</em>. Guías de integración de servicios Firebase para aplicaciones móviles. Disponible en: <a href="https://firebase.google.com/docs">https://firebase.google.com/docs</a>
-                    </li>
-                    <li>
-                        <strong>Mozilla Developer Network.</strong> (2025). <em>MDN Web Docs - Web APIs</em>. Documentación de APIs web utilizadas en desarrollo híbrido. Disponible en: <a href="https://developer.mozilla.org/en-US/docs/Web/API">https://developer.mozilla.org/en-US/docs/Web/API</a>
-                    </li>
-                    <li>
-                        <strong>OWASP Foundation.</strong> (2025). <em>OWASP Mobile Security Project</em>. Guía de seguridad para aplicaciones móviles y mejores prácticas. Disponible en: <a href="https://owasp.org/www-project-mobile-security">https://owasp.org/www-project-mobile-security</a>
-                    </li>
-                    <li>
-                        <strong>Google LLC.</strong> (2025). <em>Material Design Guidelines</em>. Principios de diseño de Google para interfaces de usuario móviles. Disponible en: <a href="https://material.io/design">https://material.io/design</a>
-                    </li>
-                    <li>
-                        <strong>World Wide Web Consortium (W3C).</strong> (2024). <em>Mobile Web Application Best Practices</em>. Estándares y recomendaciones del W3C para aplicaciones móviles. Disponible en: <a href="https://www.w3.org/TR/mwabp">https://www.w3.org/TR/mwabp</a>
-                    </li>
-                    <li>
-                        <strong>GitHub, Inc.</strong> (2025). <em>Awesome Mobile Development</em>. Repositorio curado de recursos, herramientas y frameworks para desarrollo móvil. Disponible en: <a href="https://github.com/topics/mobile-development">https://github.com/topics/mobile-development</a>
-                    </li>
-                    <li>
-                        <strong>Amazon Web Services.</strong> (2025). <em>AWS Mobile Development</em>. Documentación de servicios cloud AWS para aplicaciones móviles. Disponible en: <a href="https://aws.amazon.com/mobile">https://aws.amazon.com/mobile</a>
-                    </li>
-                    <li>
-                        <strong>Microsoft Corporation.</strong> (2025). <em>Azure Mobile Apps Documentation</em>. Guías para desarrollo de apps móviles con servicios Azure. Disponible en: <a href="https://azure.microsoft.com/en-us/products/app-service/mobile">https://azure.microsoft.com/en-us/products/app-service/mobile</a>
-                    </li>
-                </ol>
-            </div>
-        </div>
-
-    </div>
+</html>
